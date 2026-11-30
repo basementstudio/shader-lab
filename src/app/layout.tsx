@@ -75,6 +75,7 @@ export default function RootLayout({ children }: PropsWithChildren) {
     <html
       lang="en"
       dir="ltr"
+      translate="no"
       className={cn(fontsVariable)}
       suppressHydrationWarning
     >
